@@ -58,4 +58,3 @@ Essa combinação me permite não só extrair e transformar dados, mas entender 
 
 ---
 
-> *"Dados sem contexto de negócio são apenas números. Meu diferencial é unir os dois."*
